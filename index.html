@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Motivation Page</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background: linear-gradient(135deg,#111,#1e3c72,#2a5298);
+      font-family: Arial, sans-serif;
+      color:white;
+      text-align:center;
+    }
+
+    .box{
+      padding:40px;
+      border-radius:20px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    h1{
+      font-size:3rem;
+      margin-bottom:20px;
+    }
+
+    p{
+      font-size:1.5rem;
+      line-height:1.6;
+    }
+
+    @keyframes float{
+      0%{transform:translateY(0px);}
+      50%{transform:translateY(-10px);}
+      100%{transform:translateY(0px);}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Hello my friend!!!!!</h1>
+    <p>Success demands hardwork and determination.</p>
+  </div>
+
+</body>
+</html>
